@@ -19,6 +19,17 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
+# ── BLOCKED: Clear only works on Linux right now ─────────────────────────────
+Write-Host ""
+Write-Host "  Windows installs are blocked - Clear is broken on Windows." -ForegroundColor Red
+Write-Host "  Clear currently only works on Linux (Flatpak):" -ForegroundColor Yellow
+Write-Host "  https://github.com/wktkow/clear-spotify-client/blob/main/docs/linux-install.md" -ForegroundColor Yellow
+Write-Host ""
+Write-Host "  Nothing on your machine was changed." -ForegroundColor Gray
+Write-Host ""
+exit 1
+# ─────────────────────────────────────────────────────────────────────────────
+
 # ── LOCKED VERSIONS — DO NOT CHANGE ─────────────────────────────────────────
 $spicetifyVersion = "2.42.11"
 $spotifyVersion = "1.2.74.477.g3be53afe"

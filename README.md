@@ -2,6 +2,8 @@
 
 Opinionated Spotify client reducing screen clutter and improving readability.
 
+> **Linux only.** Windows is borked — see [Installation](#installation).
+
 ![Screenshot](images/screenshot1.png)
 
 ## On Hover search bar! :D
@@ -27,19 +29,13 @@ Opinionated Spotify client reducing screen clutter and improving readability.
 > Auto-updates are blocked so the versions never change. This is by design — Clear is tested
 > against these specific builds and nothing else.
 
-### On Windows:
+### On Windows: ❌ Borked — do not install
 
-0. The installer handles everything automatically — it removes any existing Spotify (Desktop or Store) and Spicetify, installs the locked versions, and blocks auto-updates.
+Windows is broken. Clear only works on Linux right now, and the Windows installer
+refuses to run.
 
-1. Open PowerShell and paste:
-
-```powershell
-iwr -useb https://raw.githubusercontent.com/wktkow/clear-spotify-client/main/powershell/install.ps1 | iex
-```
-
-(Removes any previous Clear install, downloads fresh files, applies, and launches Spotify)
-
-2. Enjoy!
+If you already have Clear on Windows, remove it with the uninstall command in the
+[Uninstall](#uninstall) section below.
 
 ### On Linux (Flatpak only):
 
@@ -52,6 +48,8 @@ iwr -useb https://raw.githubusercontent.com/wktkow/clear-spotify-client/main/pow
 ## Uninstall
 
 ### On Windows:
+
+Still works — use this to remove an existing install.
 
 Open PowerShell and paste:
 
